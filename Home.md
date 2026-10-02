@@ -11,18 +11,18 @@ Paladio bridges the gap between **conversational generative AI** and **provable 
 
 ```mermaid
 graph TD
-    User([Traveler / Client]) <-->|WebSocket & REST| FE[Next.js 15 Frontend + Radar Telemetry]
-    FE <-->|FastAPI Gateway| SWARM[LangGraph Multi-Agent Swarm]
+    User(["Traveler / Client"]) <-->|WebSocket & REST| FE["Next.js 15 Frontend + Radar Telemetry"]
+    FE <-->|FastAPI Gateway| SWARM["LangGraph Multi-Agent Swarm"]
     
     subgraph SwarmCore ["LangGraph Multi-Agent Engine"]
-        PA[Prompt Analyzer Agent] --> KG[POI Discovery & Vector RAG]
-        KG --> ML[Continuous Taste Engine (EMA 768-D)]
-        ML --> CORE[C++20 Combinatorial Solver (paladio-core)]
+        PA["Prompt Analyzer Agent"] --> KG["POI Discovery & Vector RAG"]
+        KG --> ML["Continuous Taste Engine (EMA 768-D)"]
+        ML --> CORE["C++20 Combinatorial Solver (paladio-core)"]
     end
     
     subgraph Storage ["Sovereign Data Storage"]
-        PG[(PostgreSQL 16 + pgvector)]
-        RD[(Redis State Store)]
+        PG[("PostgreSQL 16 + pgvector")]
+        RD[("Redis State Store")]
     end
     
     KG <--> PG
