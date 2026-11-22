@@ -1,40 +1,52 @@
-### 🧭 Navigation
+### Navigation
 - [[Home]]
 
-### 🚀 Tutorials
-- [[Quickstart with Docker|Quickstart-with-Docker]]
-- [[First Autonomous Swarm Trip|First-Autonomous-Swarm-Trip]]
+### Getting Started
+- [[Install with Docker|Install-with-Docker]]
+- [[Quickstart: First Trip|Quickstart-First-Trip]]
+- [[Local Development|Local-Development]]
 
-### 🛠️ How-To Guides
-- [[Run Offline Swarm|Run-Offline-Swarm]]
-- [[Add Custom LangGraph Agent|Add-Custom-LangGraph-Agent]]
-- [[Modify Engine Constraints|Modify-Engine-Constraints]]
-- [[Tune ML Taste Learning|Tune-ML-Taste-Learning]]
-- [[Configure Hybrid Scoring Weights|Configure-Hybrid-Scoring-Weights]]
-- [[Handle Human-in-the-Loop|Handle-Human-in-the-Loop]]
-- [[Hydrate POI Embeddings|Hydrate-POI-Embeddings]]
+### User Guide
+- [[Control Center & Taste Star|Control-Center-and-Taste-Star]]
+- [[Creating Trips (/engine)|Creating-Trips-Engine]]
+- [[Trip Workspace & Speed Dial|Trip-Workspace-and-Speed-Dial]]
+- [[Public Transit & Valhalla|Public-Transit-and-Valhalla]]
+- [[Bookings Wallet & Passes|Bookings-Wallet-and-Passes]]
+- [[Route Monitoring & Deals|Route-Monitoring-and-Deals]]
+- [[Costs & Group Splitting|Costs-and-Group-Splitting]]
+- [[Trip Archive, Photos & Sharing|Trip-Archive-Photos-and-Sharing]]
+- [[AI Travel Assistant|AI-Travel-Assistant]]
 
-### 📖 Technical Reference
-- [[LangGraph Swarm Architecture|LangGraph-Swarm-Architecture]]
-- [[16-D Feature Tensor|16-D-Feature-Tensor]]
-- [[Semantic Learning Engine|Semantic-Learning-Engine]]
-- [[POI Database & Vault Schema|POI-Database-and-Vault-Schema]]
-- [[Next.js Frontend Architecture|Next.js-Frontend-Architecture]]
-- [[WebSocket Gateway Telemetry|WebSocket-Gateway-Telemetry]]
-- [[FastAPI Gateway|FastAPI-Gateway]]
-- [[Scraper JSON Formats|Scraper-JSON-Formats]]
-- [[C++ Combinatorial Core|C++-Combinatorial-Core]]
+### Self-Hosting
+- [[Configuration & Env Vars|Configuration-and-Env-Vars]]
+- [[City POIs, Maps & GTFS|City-POIs-Maps-and-GTFS]]
+- [[LLM Providers & MCP Clients|LLM-Providers-and-MCP-Clients]]
+- [[Photo Sync, Relays & Secrets|Photo-Sync-Relays-and-Secrets]]
+- [[Reverse Proxy & Security|Reverse-Proxy-and-Security]]
+- [[Backups, Updates & Troubleshooting|Backups-Updates-and-Troubleshooting]]
 
-### 💡 Architectural Explanations
-- [[Macro System Architecture|Macro-System-Architecture]]
-- [[LangGraph vs. Linear Chains|LangGraph-vs-Linear-Chains]]
-- [[Sovereign ML & Semantic RAG|Sovereign-ML-and-Semantic-RAG]]
-- [[Continuous-to-Discrete Harmonics|Continuous-to-Discrete-Harmonics]]
-- [[Resilient Scraping Architecture|Resilient-Scraping-Architecture]]
-- [[Strategic Roadmap & Future Horizons|Strategic-Roadmap-and-Future-Horizons]]
+### Architecture
+- [[System Overview|System-Overview]]
+- [[Deterministic Trip Engine|Deterministic-Trip-Engine]]
+- [[C++20 Combinatorial Core|C++20-Combinatorial-Core]]
+- [[Semantic RAG & Taste Learning|Semantic-RAG-and-Taste-Learning]]
+- [[Deal Engine & Multi-Modal Transit|Deal-Engine-and-Multi-Modal-Transit]]
+- [[Agent & MCP Safety Model|Agent-and-MCP-Safety-Model]]
+- [[Frontend, PWA & Demo Mode|Frontend-PWA-and-Demo-Mode]]
 
----
-### 🔗 External Links
-- [Main GitHub Repository](https://github.com/Leandro-Juan/Paladio)
-- [Official Documentation Site](https://leandro-juan.github.io/paladio/)
+### Reference
+- [[REST API (FastAPI)|REST-API-FastAPI]]
+- [[WebSocket Protocols|WebSocket-Protocols]]
+- [[MCP Server (82 Tools)|MCP-Server-82-Tools]]
+- [[Database, Redis & Celery|Database-Redis-and-Celery]]
+- [[C++20 & Python API|C++20-and-Python-API]]
+- [[.trip Package Format|Trip-Package-Format]]
+- [[Glossary|Glossary]]
+
+### Contributing
+- [[Developer Guide|Developer-Guide]]
+
+### External Links
+- [Documentation Portal](https://leandro-juan.github.io/paladio/)
+- [Source Repository](https://github.com/Leandro-Juan/Paladio)
 - [Issue Tracker](https://github.com/Leandro-Juan/Paladio/issues)
