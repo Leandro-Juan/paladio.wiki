@@ -45,12 +45,10 @@ flowchart LR
 
 ## Quickstart with Docker Compose
 
-Clone the repository, generate `.env` secrets, and launch the 7-container cluster (`api`, `frontend`, `db`, `redis`, `valhalla`, `worker`, `beat`):
+Launch the 8-service stack (`api`, `frontend`, `db`, `redis`, `valhalla`, `worker`, `beat`, plus one-shot `migrate`) with a single command (generates `.env` secrets and downloads prebuilt multi-arch GHCR images):
 
 ```bash
-git clone https://github.com/Leandro-Juan/paladio.git
-cd paladio
-./install.sh
+curl -fsSL https://raw.githubusercontent.com/Leandro-Juan/paladio/main/scripts/install/install.sh | bash
 ```
 
 Read [[Install with Docker|Install-with-Docker]] for hardware sizing, Windows PowerShell instructions, database migrations, and `/setup` provisioning.
@@ -58,5 +56,5 @@ Read [[Install with Docker|Install-with-Docker]] for hardware sizing, Windows Po
 ## Portals and links
 
 - **Documentation Portal**: [https://leandro-juan.github.io/paladio/](https://leandro-juan.github.io/paladio/)
-- **Source Code Repository**: [https://github.com/Leandro-Juan/Paladio](https://github.com/Leandro-Juan/Paladio)
-- **Issue Tracker**: [https://github.com/Leandro-Juan/Paladio/issues](https://github.com/Leandro-Juan/Paladio/issues)
+- **Source Code Repository**: [https://github.com/Leandro-Juan/paladio](https://github.com/Leandro-Juan/paladio)
+- **Issue Tracker**: [https://github.com/Leandro-Juan/paladio/issues](https://github.com/Leandro-Juan/paladio/issues)

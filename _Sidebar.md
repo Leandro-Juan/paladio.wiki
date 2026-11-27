@@ -48,5 +48,5 @@
 
 ### External Links
 - [Documentation Portal](https://leandro-juan.github.io/paladio/)
-- [Source Repository](https://github.com/Leandro-Juan/Paladio)
-- [Issue Tracker](https://github.com/Leandro-Juan/Paladio/issues)
+- [Source Repository](https://github.com/Leandro-Juan/paladio)
+- [Issue Tracker](https://github.com/Leandro-Juan/paladio/issues)
