@@ -32,6 +32,7 @@
 - [[Semantic RAG & Taste Learning|Semantic-RAG-and-Taste-Learning]]
 - [[Deal Engine & Multi-Modal Transit|Deal-Engine-and-Multi-Modal-Transit]]
 - [[Agent & MCP Safety Model|Agent-and-MCP-Safety-Model]]
+- [[LangGraph Agentic Workflows|LangGraph-Agentic-Workflows]]
 - [[Frontend, PWA & Demo Mode|Frontend-PWA-and-Demo-Mode]]
 
 ### Reference
